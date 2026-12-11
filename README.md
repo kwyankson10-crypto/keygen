@@ -1,5 +1,9 @@
 # KeyGen — password generator
 
+<img src="docs/flyer.png" alt="keygen flyer" width="420">
+
+**[Download the Android APK](https://github.com/kwyankson10-crypto/keygen/releases/latest)**
+
 Dark "cyber" password generator.
 
 ## Features
